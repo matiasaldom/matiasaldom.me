@@ -5,8 +5,8 @@ const projectData = {
         category: 'Backend Infrastructure • Go',
         type: 'laptop',
         description: [
-            'A high-performance API gateway written in Go that sits in front of backend services and handles API-key authentication, per-plan rate limiting, response caching, and request analytics in one place, so the services behind it don\'t have to change.',
-            'Benchmarked at ~16.7k requests/sec with 0 errors at 500 concurrent clients, adding only ~0.5 ms p50 latency. Load testing exposed upstream connection-pool exhaustion causing 502s under load; fixing it increased throughput 15× and cut p99 latency from 653 ms to 18 ms.',
+            'A high-performance API gateway written in Go that sits in front of backend services and handles API-key authentication, per-key caching, configurable rate limiting, and request analytics in one place, so the services behind it don\'t have to change.',
+            'Benchmarked at ~16.7k requests/sec with 0 errors at 500 concurrent clients; the concurrency-safe caching and rate-limiting layers add only ~0.5 ms p50 latency. Load testing exposed upstream connection-pool exhaustion causing 502s under load; fixing it increased throughput 15× and cut p99 latency from 653 ms to 18 ms.',
             'Includes a management API for keys, plans, and live route changes (no restarts), a React + TypeScript dashboard, PostgreSQL-backed analytics written off the request path, and a one-command Docker Compose demo with CI.'
         ],
         images: [
@@ -44,9 +44,9 @@ const projectData = {
         category: 'Mobile Application • Social',
         type: 'phone',
         description: [
-            'Capalation is a photo-competition app for friend groups. Members join collections, shoot photos for themed albums, vote for their favourites with a points system, and see the rankings when voting closes.',
-            'I architected and built it end to end with React Native (Expo), TypeScript, and Supabase, and shipped it to the App Store (Android is in closed testing). Stripe and RevenueCat power Capalation Plus subscriptions.',
-            'Submissions are screened by AI image moderation using Google Cloud Vision, and an internal admin dashboard handles reports, appeals, subscriptions, notifications, and account operations.'
+            'Capalation is a social photo-voting app. Members join private groups, submit photos to themed competitions, vote for their favourites, and see the rankings when voting closes. Since launch, 100+ users have run 46 competitions and submitted 170+ photos.',
+            'I conceived, architected, and launched it as a solo founder on iOS, Android, and web with React Native (Expo), TypeScript, and Supabase, using a Postgres schema with row-level security to isolate user data. Stripe and RevenueCat power Plus subscriptions and paid boosts, with webhooks syncing payment status to Postgres to gate premium features.',
+            'Every upload is screened by an automated moderation pipeline using Google Cloud Vision, with flagged photos routed to an appeals queue and an admin dashboard for reports, subscriptions, credits, and notifications. Twelve user interviews shaped the move to a Plus subscription and a personalized onboarding flow.'
         ],
         images: [
             'images/capalation/feed.jpg',
@@ -82,9 +82,9 @@ const projectData = {
         category: 'Enterprise Web Platform',
         type: 'laptop',
         description: [
-            'A secure Microsoft 365 customer portal built during my internship at Pilotfish, giving clients real-time access to their assets, invoices, licenses, and support tickets, reducing manual data requests by ~70%.',
-            'Leverages the Microsoft 365 APIs to aggregate licensing data, security scores, and ticketing into a single view.',
-            'Paired with automated asset-classification workflows in Rewst that sort hundreds of client devices, cutting operational overhead for the support team.'
+            'A Django customer portal on Microsoft 365 built during my internship at Pilotfish, letting ~30 client organizations self-serve their assets, licensing, invoices, and support tickets instead of emailing support.',
+            'Leverages the Microsoft 365 APIs to aggregate licensing data, security scores, and ticketing into a single view, with organization-scoped access so each client sees only its own records.',
+            'Paired with Python and Rewst automation workflows that classify and synchronize data for ~500 managed devices, keeping asset records current without manual audits.'
         ],
         images: [
             'images/portal/dashboard.png',

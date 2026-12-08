@@ -101,12 +101,12 @@
                         I’m a Computer Science student at Trinity Western University who builds software end to end, from backend infrastructure to apps people use every day.
                     </p>
                     <p class="text-lg md:text-[19px] leading-relaxed text-soft">
-                        Recently I built a high-performance API gateway in Go that sustains ~16.7k requests/sec, and designed, built, and shipped Capalation, a photo-competition app now live on the App Store. I enjoy performance work, clean system design, and turning ideas into reliable, real-world products.
+                        Recently I built a high-performance API gateway in Go that sustains ~16.7k requests/sec, and designed, built, and launched Capalation, a social photo-voting app on iOS, Android, and web with 100+ users. I enjoy performance work, clean system design, and turning ideas into reliable, real-world products.
                     </p>
                     <div class="grid grid-cols-3 gap-4 md:gap-6 mt-3 pt-7 border-t border-line">
                         <div class="flex flex-col gap-1.5"><span class="text-3xl md:text-4xl font-bold tracking-[-0.04em]">5+</span><span class="font-mono text-xs text-muted">Projects built</span></div>
                         <div class="flex flex-col gap-1.5"><span class="text-3xl md:text-4xl font-bold tracking-[-0.04em]">16.7k</span><span class="font-mono text-xs text-muted">Req/sec, API gateway</span></div>
-                        <div class="flex flex-col gap-1.5"><span class="text-3xl md:text-4xl font-bold tracking-[-0.04em]">1</span><span class="font-mono text-xs text-muted">App live on the App Store</span></div>
+                        <div class="flex flex-col gap-1.5"><span class="text-3xl md:text-4xl font-bold tracking-[-0.04em]">100+</span><span class="font-mono text-xs text-muted">Capalation users</span></div>
                     </div>
                 </div>
             </div>
@@ -142,9 +142,9 @@
                         <p class="text-lg text-soft">Pilotfish</p>
                     </div>
                     <ul class="max-w-[760px] flex flex-col gap-3 text-base md:text-[17px] leading-relaxed text-[#2B2B29]">
-                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Developed a Django-based customer portal integrating Microsoft 365 services to provide real-time access to client assets, licensing, invoices, and support tickets, reducing manual support requests by ~70%.</span></li>
-                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Designed and implemented Python automation workflows that classified and synchronized managed device data across client environments, eliminating manual asset management processes.</span></li>
-                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Integrated backend services and APIs to securely retrieve, process, and present operational data from multiple business systems.</span></li>
+                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Built a Django customer portal on Microsoft 365 that let ~30 client organizations self-serve their assets, licensing, invoices, and support tickets, replacing requests previously emailed to support.</span></li>
+                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Designed Python and Rewst automation workflows that classified and synchronized data for ~500 managed devices, keeping asset records current without manual audits.</span></li>
+                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Implemented organization-scoped access across Microsoft 365 and internal business APIs so each client saw only its own records.</span></li>
                     </ul>
                     <p class="font-mono text-[13px] text-muted">Python · Django · Rewst · HTML/CSS · Microsoft 365 APIs</p>
                 </div>
@@ -161,8 +161,8 @@
                         <p class="text-lg text-soft">Trinity Western University</p>
                     </div>
                     <ul class="max-w-[760px] flex flex-col gap-3 text-base md:text-[17px] leading-relaxed text-[#2B2B29]">
-                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Founded Trinity Western University's first 3D Printing &amp; Modelling Club and organized workshops on CAD, additive manufacturing, and rapid prototyping.</span></li>
-                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Led club operations, event planning, and budgeting while managing a student executive team and coordinating with university stakeholders.</span></li>
+                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Founded Trinity Western University's first 3D Printing &amp; Modelling Club, growing it to ~30 members and running 4 CAD and prototyping workshops.</span></li>
+                        <li class="flex gap-4"><span class="shrink-0 w-3 h-px bg-faint mt-3.5"></span><span>Led a 4-person executive team, managed a $1,500 budget for club events, and worked with faculty.</span></li>
                     </ul>
                     <p class="font-mono text-[13px] text-muted">Leadership · Blender · Bambu Studio</p>
                 </div>
@@ -184,7 +184,7 @@
                     <span class="hidden md:block self-start pt-2.5 font-mono text-[13px] text-muted">01</span>
                     <span class="flex flex-col gap-2.5">
                         <span class="text-2xl md:text-[30px] font-bold tracking-[-0.03em] group-hover:text-muted transition-colors">API Gateway</span>
-                        <span class="max-w-[520px] text-sm md:text-base leading-relaxed text-soft">High-performance gateway in Go handling API-key auth, per-plan rate limiting, caching and analytics. ~16.7k req/s at 500 concurrent clients.</span>
+                        <span class="max-w-[520px] text-sm md:text-base leading-relaxed text-soft">High-performance gateway in Go with API-key auth, rate limiting and caching. ~16.7k req/s with 0 errors at 500 concurrent clients; a load-test fix cut p99 latency from 653 ms to 18 ms.</span>
                         <span class="font-mono text-xs text-muted">Backend · Go</span>
                     </span>
                     <img src="images/API-Gateway/overview.png" alt="API Gateway dashboard" class="w-28 h-[70px] md:w-64 md:h-40 object-cover object-top rounded-md bg-[#E6E6E2]">
@@ -198,7 +198,7 @@
                             <span class="text-2xl md:text-[30px] font-bold tracking-[-0.03em] group-hover:text-muted transition-colors">Capalation</span>
                             <span class="flex items-center gap-2 font-mono text-xs text-[#1E6B3A]"><span class="w-[7px] h-[7px] rounded-full bg-[#1E8A4A]"></span>Live on the App Store</span>
                         </span>
-                        <span class="max-w-[520px] text-sm md:text-base leading-relaxed text-soft">A photo-competition app for friend groups: themed albums, points-based voting and rankings. Built end to end in React Native and Supabase.</span>
+                        <span class="max-w-[520px] text-sm md:text-base leading-relaxed text-soft">A social photo-voting app on iOS, Android and web with 100+ users, 46 competitions and 170+ photos submitted. Built end to end in React Native and Supabase.</span>
                         <span class="font-mono text-xs text-muted">Mobile · Social</span>
                     </span>
                     <img src="images/capalation/Capalation_logo.png" alt="Capalation logo" class="w-28 h-[70px] md:w-64 md:h-40 object-cover rounded-md bg-white">
@@ -209,7 +209,7 @@
                     <span class="hidden md:block self-start pt-2.5 font-mono text-[13px] text-muted">03</span>
                     <span class="flex flex-col gap-2.5">
                         <span class="text-2xl md:text-[30px] font-bold tracking-[-0.03em] group-hover:text-muted transition-colors">Pilotfish Portal</span>
-                        <span class="max-w-[520px] text-sm md:text-base leading-relaxed text-soft">A secure Microsoft 365 customer portal giving clients real-time access to assets, invoices, licenses and tickets. Cut manual requests by ~70%.</span>
+                        <span class="max-w-[520px] text-sm md:text-base leading-relaxed text-soft">A Django customer portal on Microsoft 365 letting ~30 client organizations self-serve their assets, licensing, invoices and support tickets.</span>
                         <span class="font-mono text-xs text-muted">Web · Business</span>
                     </span>
                     <img src="images/portal/portal_cover.png" alt="Pilotfish Portal dashboard" class="w-28 h-[70px] md:w-64 md:h-40 object-cover rounded-md bg-[#E6E6E2]">
@@ -284,11 +284,19 @@
             <h2 class="text-4xl md:text-[56px] font-bold leading-none tracking-[-0.03em] mb-10 md:mb-14">Skills</h2>
             <div class="grid md:grid-cols-[200px_minmax(0,1fr)] gap-2 md:gap-10 pb-9">
                 <span class="font-mono text-[13px] text-muted md:pt-2">Languages</span>
-                <p class="text-xl md:text-2xl font-medium leading-normal tracking-[-0.015em]">Go, Java, C++, Python, TypeScript, JavaScript, SQL, Dart</p>
+                <p class="text-xl md:text-2xl font-medium leading-normal tracking-[-0.015em]">Go, Python, TypeScript, JavaScript, Java, C++, SQL, HTML, CSS</p>
             </div>
             <div class="grid md:grid-cols-[200px_minmax(0,1fr)] gap-2 md:gap-10 pt-9 border-t border-line">
                 <span class="font-mono text-[13px] text-muted md:pt-2">Tools &amp; Frameworks</span>
-                <p class="text-xl md:text-2xl font-medium leading-normal tracking-[-0.015em]">PostgreSQL, Docker, Django, React, React Native, Expo (EAS), Supabase, Flutter, Stripe, RevenueCat, Git, REST APIs</p>
+                <p class="text-xl md:text-2xl font-medium leading-normal tracking-[-0.015em]">Django, React, React Native (Expo), PostgreSQL, Redis, Docker, Git, Supabase, Stripe, RevenueCat, Google Cloud Vision, Microsoft 365, Rewst</p>
+            </div>
+            <div class="grid md:grid-cols-[200px_minmax(0,1fr)] gap-2 md:gap-10 pt-9 border-t border-line">
+                <span class="font-mono text-[13px] text-muted md:pt-2">AI Tools</span>
+                <p class="text-xl md:text-2xl font-medium leading-normal tracking-[-0.015em]">Claude Code, Cursor</p>
+            </div>
+            <div class="grid md:grid-cols-[200px_minmax(0,1fr)] gap-2 md:gap-10 pt-9 border-t border-line">
+                <span class="font-mono text-[13px] text-muted md:pt-2">Concepts</span>
+                <p class="text-xl md:text-2xl font-medium leading-normal tracking-[-0.015em]">Data Structures &amp; Algorithms, OOP, RESTful API Design, Concurrency, Authentication &amp; Authorization, Caching, Rate Limiting, Database Design, CI/CD, System Design</p>
             </div>
         </div>
     </section>
